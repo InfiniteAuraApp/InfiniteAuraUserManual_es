@@ -809,153 +809,170 @@
               </div>
             </details>
 
-            <details class="policy-sec" id="s5a">
-              <summary><span class="title">5-A) Crear una nueva sesión</span></summary>
-              <div class="sec-body">
-                <p>
-                  <strong>Nueva sesión</strong> es la pantalla principal de evaluación del proyecto.
-                  Una sesión incluye una <strong>foto</strong>, <strong>respuestas del cuestionario</strong> y (opcional) <strong>terapias</strong> y <strong>actividades</strong>.
-                  Al guardar, se calculan puntuaciones y se abre la pantalla de resultados.
-                </p>
+<details class="policy-sec" id="s5a">
+  <summary><span class="title">5-A) Crear una nueva sesión</span></summary>
+  <div class="sec-body">
+    <p>
+      La pantalla <strong>Nueva sesión</strong> se utiliza para crear una sesión de evaluación dentro del sistema.
+      El resultado depende de tres partes: <strong>Análisis de la foto</strong>, <strong>Cuestionario</strong> y <strong>Actividades</strong>.
+      Después de ejecutar el análisis, la sesión se guarda y se abre la pantalla de resultados.
+    </p>
 
-                <p>
-                  <span class="badge"><i></i>Análisis de foto</span>
-                  <span class="badge"><i></i>Cuestionario</span>
-                  <span class="badge bad"><i></i>Actividades</span>
-                  <span class="badge ok"><i></i>Analizar y guardar</span>
-                </p>
+    <p>
+      <span class="badge"><i></i>Análisis de la foto</span>
+      <span class="badge"><i></i>Cuestionario</span>
+      <span class="badge"><i></i>Actividades</span>
+      <span class="badge ok"><i></i>Analizar y luego guardar</span>
+    </p>
 
-                <div class="callout">
-                  <strong>¿Cómo llego a esta pantalla?</strong>
-                  <p class="muted" style="margin:0">
-                    Desde <strong>Detalles del individuo</strong>, toca <strong>Iniciar nueva sesión</strong>.
-                  </p>
-                </div>
+    <div class="callout">
+      <strong>¿Cómo llego a esta pantalla?</strong>
+        Desde la pantalla de detalles del individuo, elige Iniciar una nueva sesión.
+      </p>
+    </div>
 
-                <h3>1) Añadir foto de la sesión (requerida para el análisis)</h3>
-                <ol>
-                  <li>Toca <strong>Capturar foto</strong>.</li>
-                  <li>Elige fuente: <strong>Cámara</strong> o <strong>Galería</strong>.</li>
-                  <li>Tras seleccionar, el sistema analiza la imagen.</li>
-                </ol>
+    <h3>Primero: Añadir una foto de la sesión (Obligatorio)</h3>
+    <ol>
+      <li>Pulsa la opción de seleccionar foto.</li>
+      <li>Elige la fuente: <strong>Cámara</strong> o <strong>Galería</strong>.</li>
+      <li>Se revisa la foto para detectar el rostro; si no se detecta un rostro, debes elegir otra foto o tomar una más clara.</li>
+    </ol>
 
-                <details>
-                  <summary>¿Qué pasa si no se detecta un rostro?</summary>
-                  <div class="hr"></div>
-                  <p class="muted">
-                    Si la imagen no contiene un rostro claro, puede aparecer “No se detectó rostro”.
-                    Elige otra foto o captura una más clara.
-                  </p>
-                </details>
+  <h3>Segundo: Seleccionar el contexto de la foto</h3>
+  <ol>
+    <li>El contexto de la foto es una descripción del estado del individuo <strong>en el momento de tomar la foto</strong> únicamente, y no una evaluación permanente.</li>
+    <li>Elige <strong>un solo valor</strong> según el comportamiento visible durante la toma.</li>
+    <li>Significado de las opciones:
+      <ul>
+        <li><code>Normal</code>: Cooperación normal, sin miedo claro ni rechazo claro, incluso si las expresiones faciales son neutras.</li>
+        <li><code>Tímido</code>: Timidez o evitar mirar a la cámara, manteniéndose en general cooperativo.</li>
+        <li><code>Miedo</code>: Señales claras de miedo durante la toma, como tensión intensa, llanto, gran malestar o intentar alejarse por miedo.</li>
+        <li><code>No dispuesto a responder</code>: Rechazo claro a la toma o resistencia, como apartar la cara/el teléfono, cubrirse la cara con la mano o no permitir que se tome la foto.</li>
+      </ul>
+    </li>
+    <li>Si el estado no está claro, elige <code>Normal</code>.</li>
+    <li>La aplicación puede restringir automáticamente algunas opciones si entran en conflicto con los resultados del análisis de la foto (según la lógica de validación del sistema).</li>
+  </ol>
 
-                <h3>2) Completar el cuestionario</h3>
-                <ol>
-                  <li>Verás una lista de preguntas.</li>
-                  <li>Para cada pregunta elige una puntuación de 1 a 5.</li>
-                  <li>Completa todas las preguntas requeridas para resultados más precisos.</li>
-                </ol>
+  <h3>Tercero: Completar el cuestionario</h3>
+    <ol>
+      <li>Elige una respuesta para las preguntas con valores de 1 a 5.</li>
+      <li><strong>Requisito básico:</strong> Debes responder al menos una pregunta antes de ejecutar el análisis.</li>
+      <li>Completar todas las preguntas da un resultado más preciso.</li>
+    </ol>
 
-                <h3>3) (Opcional) Añadir terapias a la sesión</h3>
-                <ol>
-                  <li>Abre <strong>Terapias</strong>.</li>
-                  <li>Activa una terapia (switch) para incluirla.</li>
-                  <li>Para cada terapia puedes introducir:
-                    <ul>
-                      <li><strong>Objetivo</strong></li>
-                      <li><strong>Notas</strong></li>
-                      <li><strong>Efectividad</strong> (1–5)</li>
-                    </ul>
-                  </li>
-                </ol>
+    <h3>Cuarto: Añadir actividades a la sesión (Obligatorio)</h3>
+  <ol>
+    <li>En la sección <strong>Actividades</strong>, elige al menos una actividad.</li>
+    <li>Para cada actividad, introduce <strong>repeticiones/día</strong> para que sea <strong>1 o más</strong>.</li>
+    <li>Se pueden añadir notas opcionales para la actividad.</li>
+    <li><strong>Requisito básico:</strong> No se puede ejecutar el análisis si no se selecciona al menos una actividad con repeticiones/día (≥ 1).</li>
+  </ol>
 
-                <h3>4) Añadir actividades</h3>
-                <ol>
-                  <li>En <strong>Actividades</strong>, elige una actividad.</li>
-                  <li>Configura:
-                    <ul>
-                      <li><strong>Repeticiones por día</strong></li>
-                      <li><strong>Notas</strong> (opcional)</li>
-                    </ul>
-                  </li>
-                  <li>Toca <strong>Añadir actividad</strong> para agregarla a la lista.</li>
-                  <li>Puedes eliminar una actividad si es necesario.</li>
-                </ol>
+    <h3>Quinto: Ejecutar el análisis</h3>
+  <ol>
+    <li>Pulsa el botón <strong>Analizar</strong>.</li>
+    <li>Se calculan los siguientes valores:
+      <ul>
+        <li><strong>Puntuación de la foto</strong> (0–100)</li>
+        <li><strong>Puntuación del cuestionario</strong> (0–100)</li>
+        <li><strong>Puntuación de actividades</strong> (0–100)</li>
+        <li><strong>Puntuación total</strong> (0–100)
+        </li>
+      </ul>
+    </li>
+  </ol>
 
-                <h3>5) Guardar y abrir resultados</h3>
-                <ol>
-                  <li>Toca <strong>Analizar</strong>.</li>
-                  <li>La sesión se guarda con puntuaciones:
-                    <ul>
-                      <li><strong>Puntuación de foto</strong></li>
-                      <li><strong>Puntuación del cuestionario</strong></li>
-                      <li><strong>Puntuación de actividades</strong></li>
-                      <li><strong>Puntuación combinada</strong></li>
-                    </ul>
-                  </li>
-                  <li>Tras guardar, se abre <strong>Resultados de la sesión</strong>.</li>
-                </ol>
+    <h3>Sexto: (Según el tipo de cuenta) Añadir terapias a la sesión</h3>
+  <ol>
+    <li>La sección <strong>Terapias</strong> puede aparecer solo para las cuentas autorizadas dentro del sistema.</li>
+    <li>Al activar una terapia dentro de la sesión, puedes introducir:
+      <ul>
+        <li><strong>Objetivo</strong> (Opcional)</li>
+        <li><strong>Notas</strong> (Opcional)</li>
+        <li><strong>Eficacia</strong> (1–5) obligatoria al seleccionar la terapia para indicar qué tan efectiva es</li>
+      </ul>
+    </li>
+  </ol>
 
-                <div class="callout">
-                  <strong>Nota de seguridad (del proyecto)</strong>
-                  <p class="muted" style="margin:0">
-                    La foto de la sesión y las respuestas del cuestionario se manejan de forma segura (cifrado/descifrado para usuarios autorizados),
-                    por eso puede haber un pequeño tiempo extra de carga al abrir los resultados.
-                  </p>
-                </div>
-              </div>
-            </details>
+    <h3>Finalmente: Guardar la sesión y abrir los resultados</h3>
+  <ol>
+    <li>Después de que el análisis se complete correctamente, pulsa <strong>Guardar</strong>.</li>
+    <li>La sesión se guarda con los campos principales de resultados, además de:</li>
+    <li>Después de guardar, se abre directamente la pantalla de <strong>sesiones actuales del individuo</strong>.</li>
+  </ol>
+  </div>
+</details>
 
-            <details class="policy-sec" id="s5b">
-              <summary><span class="title">5-B) Resultados de la sesión</span></summary>
-              <div class="sec-body">
-                <p>
-                  <strong>Resultados de la sesión</strong> muestra detalles tras guardar: puntuaciones, foto (si existe),
-                  y respuestas del cuestionario en modo <strong>solo lectura</strong>, además de terapias y actividades guardadas.
-                </p>
+<details class="policy-sec" id="s5b"> 
+  <summary><span class="title">5-B) Resultados de la sesión</span></summary>
+  <div class="sec-body">
+    <p>
+      La pantalla <strong>Resultados de la sesión</strong> muestra los detalles de la sesión después de guardarla: puntuaciones, datos de la foto (si existen),
+      y respuestas del cuestionario, además de las actividades (y pueden aparecer terapias según lo que se haya añadido dentro de la sesión).
+      Los datos aquí son solo para visualización y no se modifican los resultados de una sesión guardada desde la pantalla de resultados.
+    </p>
 
-                <p>
-                  <span class="badge"><i></i>Resultados</span>
-                  <span class="badge"><i></i>Foto de la sesión</span>
-                  <span class="badge warn"><i></i>Respuestas</span>
-                  <span class="badge ok"><i></i>Terapias y actividades</span>
-                </p>
+    <p>
+      <span class="badge"><i></i>Puntuación total</span>
+      <span class="badge"><i></i>Detalles de las puntuaciones</span>
+      <span class="badge"><i></i>Cuestionario</span>
+      <span class="badge"><i></i>Actividades</span>
+    </p>
 
-                <h3>¿Cómo abro los resultados?</h3>
-                <ol>
-                  <li>Abre <strong>Detalles del individuo</strong>.</li>
-                  <li>En la lista de sesiones, toca una sesión.</li>
-                  <li>Se abre <strong>Resultados de la sesión</strong>.</li>
-                </ol>
+    <h3>¿Cómo se abren los resultados de una sesión?</h3>
+    <ol>
+      <li>Abre <strong>Detalles del individuo</strong>.</li>
+      <li>En la lista de <strong>Sesiones</strong>, selecciona la sesión requerida.</li>
+      <li>Se abre la pantalla <strong>Resultados de la sesión</strong>.</li>
+    </ol>
 
-                <h3>¿Qué verás?</h3>
-                <ol>
-                  <li><strong>Parte superior</strong>: fecha/hora y resumen.</li>
-                  <li><strong>Puntuaciones</strong>: Foto / Cuestionario / Actividades / Combinada (0 a 100).</li>
-                  <li><strong>Foto de la sesión</strong> (si se guardó): se muestra tras cargar y descifrar para usuarios autorizados.</li>
-                  <li><strong>Respuestas del cuestionario</strong>: por pregunta (1–5) con icono <strong>🔒</strong> (solo lectura).</li>
-                  <li><strong>Terapias</strong>: objetivo, notas, efectividad.</li>
-                  <li><strong>Actividades</strong>: repeticiones/día y notas (si hay).</li>
-                </ol>
+    <h3>Contenido que aparece dentro de los resultados</h3>
+    <ol>
+      <li><strong>Resumen de la sesión</strong>: fecha y hora y un resumen rápido.</li>
+      <li><strong>Puntuaciones</strong> (0–100):
+        <ul>
+          <li><strong>Puntuación de la foto</strong></li>
+          <li><strong>Puntuación del cuestionario</strong></li>
+          <li><strong>Puntuación de actividades</strong></li>
+          <li><strong>Puntuación total</strong> mostrando los pesos usados en el sistema (análisis de la foto 0.35, cuestionario 0.35, actividades 0.30).</li>
+        </ul>
+      </li>
+      <li><strong>Actividades</strong>:
+        <ul>
+          <li>Mostrar la lista de actividades añadidas a la sesión.</li>
+          <li>Mostrar el número de actividades y el total de repeticiones cuando esté disponible.</li>
+        </ul>
+      </li>
+      <li><strong>Cuestionario</strong>:
+        <ul>
+          <li>Mostrar las respuestas del cuestionario con valores 1–5 solo para visualización.</li>
+        </ul>
+      </li>
+      <li><strong>Terapias</strong> (si se añadieron en la sesión):
+        <ul>
+          <li>Los elementos de terapia aparecen con el objetivo, notas y eficacia si se añadieron.</li>
+        </ul>
+      </li>
+    </ol>
 
-                <details>
-                  <summary>¿Por qué a veces no aparece la foto de la sesión?</summary>
-                  <div class="hr"></div>
-                  <ul>
-                    <li class="muted">La sesión pudo guardarse sin foto.</li>
-                    <li class="muted">Puede haber demora mientras se carga/descifra.</li>
-                    <li class="muted">La cuenta actual puede no tener permiso/clave para verla (según la lógica de compartición).</li>
-                  </ul>
-                </details>
+    <details>
+      <summary>¿Cuándo podría no aparecer la foto de la sesión?</summary>
+      <div class="hr"></div>
+      <ul>
+        <li class="muted">La sesión puede guardarse sin una foto visible.</li>
+        <li class="muted">Puede haber un retraso mientras se carga/descodifica la foto según el mecanismo de protección del sistema.</li>
+        <li class="muted">Puede no estar disponible el permiso para ver el contenido en la cuenta actual según la lógica de compartición y permisos.</li>
+      </ul>
+    </details>
 
-                <div class="callout">
-                  <strong>Cómo se conectan los resultados con otras pantallas</strong>
-                  <p class="muted" style="margin:0">
-                    Los resultados se abren desde <strong>Detalles del individuo</strong> (lista de sesiones),
-                    y pueden alimentar resúmenes de <strong>Estado</strong> y analíticas de rendimiento cuando estén habilitadas.
-                  </p>
-                </div>
-              </div>
-            </details>
+    <div class="callout">
+      Relación de los resultados con otras pantallas
+        Los resultados de la sesión están vinculados a la lista de sesiones en los detalles del individuo y se incluyen en los cálculos de rendimiento e informes según los permisos de la cuenta.
+    </div>
+  </div>
+</details>
+
 
             <details class="policy-sec" id="s5c">
               <summary><span class="title">5-C) Tutor: Directorio de centros y enviar una solicitud de reserva</span></summary>
@@ -1588,3 +1605,4 @@
 
 </body>
 </html>
+
